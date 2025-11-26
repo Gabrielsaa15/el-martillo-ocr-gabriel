@@ -1,0 +1,16 @@
+# Requisitos para OCR + Claude (Anthropic)
+# Nota: tesseract OCR debe instalarse en el sistema (e.g. apt install tesseract-ocr, brew install tesseract)
+anthropic
+langchain
+python-dotenv
+pillow
+pytesseract
+opencv-python-headless
+numpy
+pdf2image
+pdfplumber
+requests
+tqdm
+torch
+transformers
+fitz 
